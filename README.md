@@ -11,6 +11,7 @@ Martial Mastery Reborn expands and enhances the melee combat system with a wide 
 - **Mental Training:** A technique creation system that allows you to develop new combat techniques through training.
 - **Improved Combat Variety:** Different techniques produce different results, from knockdowns and stuns to damage and incapacitation.
 - **Massive Technique Variety:** An extensive arsenal of techniques covering a huge range of fighting styles, from technical martial arts to raw, brutal force. Featuring over 40 hand strikes, 30+ kicking techniques and over 40 takedowns, throws, trips and slams, with different execution methods and grappling mechanics. Arm bars? Leg locks? Rear-naked chokes? Or just a good old-fashioned slap across the face? We've got it all!
+- **Wide Range of Styles:** From refined martial arts to street brawling and dirty fighting, with techniques built on both trained and untrained, improvised moves.
 
 ## Forge Your Own Fighting Style
 
