@@ -6,7 +6,7 @@ Martial Mastery Reborn expands and enhances the melee combat system with a wide 
 
 - **New Martial Arts Techniques:** A variety of punches, kicks, throws, trips, takedowns and slams.
 - **Grappling & Submissions:** Grab, control and overpower opponents with different grappling techniques and submission holds.
-- **Ground Fighting:** Falling isn't always the end — sometimes it's just the beginning. Continue fighting after a takedown, with new options for attacking, controlling and pinning opponents to the ground, including ground-and-pound techniques to strike downed enemies.
+- **Ground Fighting: Falling isn't always the end — sometimes it's just the beginning. Continue fighting after a takedown, with new options for attacking, controlling and pinning opponents to the ground, including ground-and-pound techniques and a variety of submission holds, from chokes to joint-breaking techniques.
 - **Directional Takedowns:** Perform throws and takedowns in different directions, adding more variety to grappling.
 - **Mental Training:** A technique creation system that allows you to develop new combat techniques through training.
 - **Improved Combat Variety:** Different techniques produce different results, from knockdowns and stuns to damage and incapacitation.
