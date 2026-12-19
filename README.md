@@ -11,6 +11,16 @@ Martial Mastery Reborn expands and enhances the melee combat system with a wide 
 - **Mental Training:** A technique creation system that allows you to develop new combat techniques through training.
 - **Improved Combat Variety:** Different techniques produce different results, from knockdowns and stuns to damage and incapacitation.
 
+## Forge Your Own Fighting Style
+
+Fight your way. Follow whatever martial path you choose, from a devastating stand-up fighter who overwhelms opponents with powerful strikes, to a grappler who dominates through powerful takedowns and ground control. Become a dirty fighter who relies on ruthless, survival-driven techniques, or a professional, merciless hitman who turns almost anything into a weapon to eliminate his target.
+
+You can also create something entirely different: a mixed, chaotic or simple fighting style. Perhaps you'd rather play a laid-back character who avoids extreme combat, focusing on keeping distance, escaping dangerous situations, breaking free from grabs and using defensive or neutral techniques to stay out of trouble.
+
+Want a brute built around raw strength? A lethal combatant? A ferocious beast-like fighter who bites, scratches and fights like an untamed animal? Or perhaps a combination of all of them?
+
+The choice is yours. With countless techniques, combinations and possibilities, your imagination is the only limit.
+
 ## Credits
 
 - **Original Martial Mastery:** John-Candlebury.
