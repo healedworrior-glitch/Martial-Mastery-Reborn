@@ -25,8 +25,8 @@ The choice is yours. With countless techniques, combinations and possibilities, 
 
 ## Credits
 
-- Original mod used as the basis for Reborn: Martial Mastery by John-Candlebury.
-- **Cataclysm: Dark Days Ahead:** 
+- Original mod used as the basis for Reborn: Martial Mastery by John-Candlebury(from Cataclysm: Dark Days Ahead).
+
 - **Martial Mastery Reborn Created and maintained by** healedworrior-glitch (Northen Raider).
 
 ## License
