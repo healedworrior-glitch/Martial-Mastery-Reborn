@@ -1,6 +1,6 @@
 # Martial Mastery Reborn
 
-Martial Mastery Reborn expands and enhances the melee combat system with a wide variety of martial arts techniques and grappling mechanics.
+Martial Mastery Reborn expands and enhances the melee combat system with a wide variety of martial arts techniques and grappling mechanics for the cataclysm dark days ahead (CDDA).
 
 ## Features
 
