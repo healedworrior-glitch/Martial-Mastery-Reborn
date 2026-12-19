@@ -15,8 +15,9 @@ Martial Mastery Reborn expands and enhances the melee combat system with a wide 
 
 - **Original Martial Mastery:** John-Candlebury.
 - **Cataclysm: Dark Days Ahead:** 
+- **Martial Mastery Reborn Created and maintained by** healedworrior-glitch (Northen Raider).
 
 ## License
 
-License information will be added before public release.
+This project is licensed under the **Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)** license. See the [LICENSE](LICENSE) file for details.
 
